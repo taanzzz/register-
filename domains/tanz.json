@@ -1,17 +1,18 @@
 {
   "repo": "https://github.com/taanzzz/tanz",
-
   "owner": {
     "username": "taanzzz",
     "email": "poroshislamtarek123@gmail.com"
   },
-
   "target": {
     "CNAME": {
       "name": "tanz",
       "value": "cname.vercel-dns.com"
+    },
+    "TXT": {
+      "name": "_vercel.tanz",
+      "value": "vc-domain-verify=tanz.is-a-good.dev,8e16d3eb9da3fd289429"
     }
   },
-
   "proxied": false
 }
